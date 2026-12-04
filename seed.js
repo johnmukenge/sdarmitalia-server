@@ -155,6 +155,30 @@ const newsData = [
     status: 'published',
     views: 634,
   },
+  {
+    title: 'Settimana di Preghiera Adulti 2026',
+    subtitle: 'La Chiesa prima della crisi finale (4-13 dicembre 2026)',
+    content:
+      'Dal 4 al 13 dicembre 2026 la comunità è invitata a partecipare alla Settimana di Preghiera per adulti sul tema "La Chiesa prima della crisi finale". Le meditazioni giornaliere incoraggiano preparazione spirituale, consacrazione personale e unità nella chiesa.',
+    author: 'Team Media SDA Italia',
+    category: 'evento',
+    tags: ['settimana preghiera', 'adulti', '2026', 'crisi finale', 'devozione'],
+    status: 'published',
+    featured: true,
+    views: 0,
+  },
+  {
+    title: 'Settimana di Preghiera Bambini 2026',
+    subtitle: 'Preparati per vincere (Pazienza, Fiducia, Perseveranza e Fede)',
+    content:
+      'È disponibile la Settimana di Preghiera per bambini dal 4 al 13 dicembre 2026 con il tema "Preparati per vincere". Gli incontri e le letture guidano i più piccoli su quattro valori fondamentali: Pazienza, Fiducia, Perseveranza e Fede.',
+    author: 'Team Media SDA Italia',
+    category: 'evento',
+    tags: ['settimana preghiera', 'bambini', '2026', 'pazienza', 'fiducia', 'perseveranza', 'fede'],
+    status: 'published',
+    featured: true,
+    views: 0,
+  },
 ];
 
 /**

@@ -34,6 +34,24 @@ const newsData = [
     author: 'Pastore Giordano Tinta',
     publishedAt: new Date(),
   },
+  {
+    title: 'Settimana di Preghiera Adulti 2026',
+    subtitle: 'La Chiesa prima della crisi finale (4-13 dicembre 2026)',
+    content:
+      'Rivista dedicata agli adulti per la Settimana di Preghiera 2026. Un percorso spirituale quotidiano per prepararsi con fede e unità.',
+    image: 'https://via.placeholder.com/600',
+    author: 'Team Media SDA Italia',
+    publishedAt: new Date('2026-12-04T09:00:00.000Z'),
+  },
+  {
+    title: 'Settimana di Preghiera Bambini 2026',
+    subtitle: 'Preparati per vincere: Pazienza, Fiducia, Perseveranza e Fede',
+    content:
+      'Rivista per bambini della Settimana di Preghiera 2026 con riflessioni e attività sui temi di Pazienza, Fiducia, Perseveranza e Fede.',
+    image: 'https://via.placeholder.com/600',
+    author: 'Team Media SDA Italia',
+    publishedAt: new Date('2026-12-04T10:00:00.000Z'),
+  },
 ];
 
 const seedDatabase = async () => {
